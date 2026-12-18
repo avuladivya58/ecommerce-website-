@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    width: 800px;
+    height: 900px;
+    background-color: beige;
+    margin: auto;
+}
+#tophalf{
+    height: 400px;
+    width: 800px;
+    display: flex;
+    align-items: center;
+}
+#pimg{
+    height: 400px;
+    width: 400px;
+}
+img{
+    height: 400px;
+    width: 400px;
+}
+#pdetail{
+    height: 400px;
+    width: 400px;
+    padding-top: 40px;
+    padding-left: 40px;
+    text-transform: capitalize;
+}
+#brand,#category,#descrip,#price,#butn{
+    padding-top: 20px;
+}
+#addToCart,#backToHome{
+    background-color: rgb(51, 80, 208);
+    border: none;
+    color: white;
+    padding: 8px 25px;
+    border-radius: 5px;
+}
+#backToHome{
+    background-color: red;
+}
+#review{
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 40px;
+}
+#comment,#nam{
+    padding-top: 20px;
+}
+#priceR{
+    color: red;
+    padding-left: 5px;
+    font-size: 20px;
+}

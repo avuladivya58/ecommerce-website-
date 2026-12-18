@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f2f2f2;
+    padding: 20px;
+}
+#cartContainer{
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+#cartContent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.prod-info{
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: black;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.top{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.image{
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    background: whitesmoke;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.text{
+    flex: 1;
+    text-align: center;
+}
+
+.text h4{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.text h3{
+    font-size: 14px;
+    font-weight: normal;
+    color:grey;
+    margin: 5px 0;
+    line-height: 1.4;
+}
+.text h3:last-child{
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    margin-top: 12px;
+}
+.prod-info > div:last-child{
+    text-align: center;
+}
+
+.prod-info button{
+    padding: 10px 22px;
+    background: orangered;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.prod-info button:hover{
+    background:red;
+}
+
+/* Total Bill */
+#totalPrice{
+    background: white;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: black;
+}
+
+#totalPrice h2{
+    font-size: 22px;
+    color: black;
+}
+/* @media (max-width: 600px){
+    .top{
+        flex-direction: column;
+    }
+    .image{
+        width: 100%;
+        height: 220px;
+    }
+} */

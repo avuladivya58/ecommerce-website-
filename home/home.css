@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 80px;
+    /* width: 90%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: purple;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#hm{
+    flex-basis: 55%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#sr{
+    flex-basis: 50%;
+}
+button{
+    height: 30px;
+    width: 300px;
+}
+#cr{
+    flex-basis: 25%;
+}
+main{
+    height:450px;
+    width:300px;
+    background-color:white;
+    text-align: center;
+    color: black;
+}
+img{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+}
+#productContainer{
+    gap:25px;
+    padding:30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+h2{
+    font-size: 20px;
+}
+h5{
+    font-size: 15px;
+}
+h4{
+    color: red;
+}
+.rating{
+    height: 25px;
+    width: 80px;
+   background-color: green;
+   color: white;
+   border-radius: 5px;
+}
+.detail{
+    height: 25px;
+    width: 80px;
+   background-color: purple;
+   color: white;
+   border-radius: 5px;
+}
+.bottom{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 15px;
+}
+.top{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* Product Details Page */
+
+.productDetails {
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 0 0 15px gray;
+    border-radius: 10px;
+}
+
+.backBtn {
+    padding: 10px 20px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.detailsProduct {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.largeImage img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.productInfo {
+    max-width: 500px;
+}
+
+.productInfo h1 {
+    font-size: 30px;
+}
+
+.productInfo h3 {
+    margin: 15px 0;
+}
+
+.productInfo p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Reviews */
+
+.reviews {
+    margin-top: 40px;
+}
+
+.reviews h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.review {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+
+.review h3 {
+    margin: 0 0 8px;
+}
+
+.review p {
+    margin: 8px 0;
+}
+#btn{
+    border-radius: 50%;
+    height: 30px;
+    width: 100px;
+}
+body{
+    background-color: aqua;
+}
